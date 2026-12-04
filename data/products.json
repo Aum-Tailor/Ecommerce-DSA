@@ -1,0 +1,162 @@
+[
+    {
+        "product_id": "P1020",
+        "name": "Football",
+        "category": "Sports",
+        "price": 899.0,
+        "stock": 20,
+        "description": "Standard size training football"
+    },
+    {
+        "product_id": "P1017",
+        "name": "Storage Organizer",
+        "category": "Home & Kitchen",
+        "price": 899.0,
+        "stock": 26,
+        "description": "Multipurpose home storage organizer"
+    },
+    {
+        "product_id": "P1005",
+        "name": "USB C Hub",
+        "category": "Electronics",
+        "price": 1299.0,
+        "stock": 20,
+        "description": "Multiport USB C connectivity hub"
+    },
+    {
+        "product_id": "P1012",
+        "name": "Travel Backpack",
+        "category": "Fashion",
+        "price": 1499.0,
+        "stock": 24,
+        "description": "Durable travel backpack"
+    },
+    {
+        "product_id": "P1010",
+        "name": "Leather Wallet",
+        "category": "Fashion",
+        "price": 799.0,
+        "stock": 28,
+        "description": "Compact everyday leather wallet"
+    },
+    {
+        "product_id": "P1011",
+        "name": "Sports Jacket",
+        "category": "Fashion",
+        "price": 1999.0,
+        "stock": 16,
+        "description": "Lightweight sports jacket"
+    },
+    {
+        "product_id": "P1004",
+        "name": "Laptop Stand",
+        "category": "Electronics",
+        "price": 799.0,
+        "stock": 30,
+        "description": "Adjustable aluminium laptop stand"
+    },
+    {
+        "product_id": "P1016",
+        "name": "Coffee Maker",
+        "category": "Home & Kitchen",
+        "price": 3499.0,
+        "stock": 12,
+        "description": "Compact electric coffee maker"
+    },
+    {
+        "product_id": "P1009",
+        "name": "Running Shoes",
+        "category": "Fashion",
+        "price": 2499.0,
+        "stock": 22,
+        "description": "Lightweight running shoes"
+    },
+    {
+        "product_id": "P1006",
+        "name": "Smart Watch",
+        "category": "Electronics",
+        "price": 3499.0,
+        "stock": 18,
+        "description": "Smart watch with fitness tracking"
+    },
+    {
+        "product_id": "P1003",
+        "name": "Mechanical Keyboard",
+        "category": "Electronics",
+        "price": 2499.0,
+        "stock": 15,
+        "description": "Mechanical keyboard with RGB lighting"
+    },
+    {
+        "product_id": "P1002",
+        "name": "Gaming Mouse",
+        "category": "Electronics",
+        "price": 899.0,
+        "stock": 40,
+        "description": "Ergonomic gaming mouse"
+    },
+    {
+        "product_id": "P1019",
+        "name": "Dumbbell Set",
+        "category": "Sports",
+        "price": 1999.0,
+        "stock": 14,
+        "description": "Adjustable home workout dumbbell set"
+    },
+    {
+        "product_id": "P1015",
+        "name": "Water Bottle",
+        "category": "Home & Kitchen",
+        "price": 499.0,
+        "stock": 45,
+        "description": "Reusable stainless steel water bottle"
+    },
+    {
+        "product_id": "P1018",
+        "name": "Yoga Mat",
+        "category": "Sports",
+        "price": 799.0,
+        "stock": 30,
+        "description": "Non-slip exercise yoga mat"
+    },
+    {
+        "product_id": "P1007",
+        "name": "Cotton T Shirt",
+        "category": "Fashion",
+        "price": 499.0,
+        "stock": 50,
+        "description": "Regular fit cotton T shirt"
+    },
+    {
+        "product_id": "P1013",
+        "name": "Table Lamp",
+        "category": "Home & Kitchen",
+        "price": 699.0,
+        "stock": 32,
+        "description": "LED study table lamp"
+    },
+    {
+        "product_id": "P1008",
+        "name": "Denim Jeans",
+        "category": "Fashion",
+        "price": 1299.0,
+        "stock": 35,
+        "description": "Slim fit denim jeans"
+    },
+    {
+        "product_id": "P1014",
+        "name": "Office Chair",
+        "category": "Home & Kitchen",
+        "price": 5499.0,
+        "stock": 10,
+        "description": "Ergonomic office chair"
+    },
+    {
+        "product_id": "P1001",
+        "name": "Wireless Headphones",
+        "category": "Electronics",
+        "price": 2499.0,
+        "stock": 25,
+        "description": "Bluetooth wireless headphones"
+    }
+]
