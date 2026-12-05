@@ -39,7 +39,7 @@ class Cart:
         return self.items.search(product_id)
 
     def get_items(self):
-        return self.items.values()
+        return self.items.entries()
 
     def get_item_count(self):
         return self.items.size

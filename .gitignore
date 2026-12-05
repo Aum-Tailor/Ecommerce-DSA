@@ -1,0 +1,13 @@
+@"
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

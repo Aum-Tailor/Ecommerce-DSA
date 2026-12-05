@@ -22,7 +22,6 @@ class HashTable:
         bucket.append((key, value))
         self.size += 1
 
-        # Resize when load factor exceeds 0.75
         if self.load_factor() > 0.75:
             self._resize()
 
@@ -92,12 +91,13 @@ class HashTable:
                 result.append(value)
 
         return result
-    # Return all stored values
-    def values(self):
+
+    # Return all stored key-value pairs
+    def entries(self):
         result = []
 
         for bucket in self.buckets:
             for key, value in bucket:
-                result.append(value)
+                result.append((key, value))
 
-        return result   
+        return result

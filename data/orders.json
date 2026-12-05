@@ -1,0 +1,25 @@
+[
+    {
+        "order_id": "ORD1001",
+        "customer_id": "C1001",
+        "items": [
+            {
+                "product_id": "P1004",
+                "name": "Laptop Stand",
+                "category": "Electronics",
+                "price": 799.0,
+                "quantity": 1
+            },
+            {
+                "product_id": "P1009",
+                "name": "Running Shoes",
+                "category": "Fashion",
+                "price": 2499.0,
+                "quantity": 1
+            }
+        ],
+        "total_amount": 3298.0,
+        "status": "Placed",
+        "created_at": "2026-12-05 23:06:13"
+    }
+]
